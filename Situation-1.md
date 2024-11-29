@@ -15,4 +15,14 @@ Capture lancée entre le switch et la direction
 
 On peut y voir que la requête DNS pour www.google.com a été refusé
 
+## Affichage du fichier de configuration du résolveur
+
+Utilisation de la commande : cat /etc/bind/named.conf pour afficher le contenu du fichier
+
+![Capture d'écran 2024-11-29 153129](https://github.com/user-attachments/assets/c262fed4-56a1-486b-bc10-3ca085e2704e)
+
+Le client n'est pas autorisé à utiliser la récursion car il n'est pas dans la plage 192.168.1.0, il ne pourra donc pas résoudre  les noms de domaine.
+
+
+
 
