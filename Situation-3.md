@@ -56,6 +56,17 @@ Il faut ajouter la configuration des deux zones dans le fichier named.conf sans 
 
 ![Capture d'écran 2024-11-29 185133](https://github.com/user-attachments/assets/3a65663e-4ce1-4d0c-8be5-57504fe1dfdb)
 
+Après toutes ces modifications je retente sur la direction un dig en inverse et en directe. Et ensuite un ping classique. Tout fonctionne, le problème est résolu.
+
+![Capture d'écran 2024-11-29 185600](https://github.com/user-attachments/assets/fcc4e549-67ba-487e-b5e8-20a2736b471c)
+
+![Capture d'écran 2024-11-29 185623](https://github.com/user-attachments/assets/6c1c06c8-5e41-40cc-aaf5-9b8a9e41e6d4)
+
+
+![Capture d'écran 2024-11-29 185651](https://github.com/user-attachments/assets/b0c353cd-2898-4213-b441-55e3782625a1)
+
+
+
 
 
 
