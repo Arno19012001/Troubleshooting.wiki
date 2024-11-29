@@ -5,7 +5,7 @@ L'erreur "Temporary failure in name resolution" indique un problème de résolut
 
 ![Capture d'écran 2024-11-29 151407](https://github.com/user-attachments/assets/0e501cbe-bf69-4429-a79a-203b6ff9416a)
 
-# Collecte des symptômes
+# Collecte des symptômes : 
 
 ## Wireshark
 
@@ -22,6 +22,14 @@ Utilisation de la commande : cat /etc/bind/named.conf pour afficher le contenu d
 ![Capture d'écran 2024-11-29 153129](https://github.com/user-attachments/assets/c262fed4-56a1-486b-bc10-3ca085e2704e)
 
 Le client n'est pas autorisé à utiliser la récursion car il n'est pas dans la plage 192.168.1.0, il ne pourra donc pas résoudre  les noms de domaine.
+
+# Description du problème : 
+
+L'erreur se trouve dans le paramètre allow-recursion. Le serveur DNS refuse les requêtes provenant du client car l’adresse IP du client n’est pas incluse dans la directive "allow-recursion". Il autorise les requêtes pour les clients du réseau 192.168.1.0/24 au lieu 192.168.0.0/24 dans lequel se trouve le client.
+
+# Proposition de solution : 
+
+Il faut modifier dans la configuration du fichier /etc/bind/named.conf le paramètre "allow-recursion" et y mettre la bonne valeur : 192.168.0.0/24 et ensuite redémarrer le processus named.
 
 
 
