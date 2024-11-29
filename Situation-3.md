@@ -6,4 +6,16 @@ Je ping d'abord www.google.com : Cela fonctionne correctement. Le ping retourne 
 
 # Collecte des symptômes : 
 
+## Essais de la commande dig (-x) sur la machine direction
+
+Il y a une erreur en directe comme en inverse.
+
+![Capture d'écran 2024-11-29 182010](https://github.com/user-attachments/assets/d4aca117-d912-4692-b1de-a34ec27098f6)
+
+![Capture d'écran 2024-11-29 182121](https://github.com/user-attachments/assets/ee6360c7-4471-445b-ae85-dcae94d37509)
+
+## netstat -nltpu
+
+
+
 
