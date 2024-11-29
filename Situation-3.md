@@ -16,6 +16,12 @@ Il y a une erreur en directe comme en inverse.
 
 ## netstat -nltpu
 
+J'utilise la commande "netstat -nltpu" pour pouvoir identifier les ports à l'écoute.
+
+### Le resolver
+
+
+
 
 
 
