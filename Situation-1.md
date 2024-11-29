@@ -31,6 +31,20 @@ L'erreur se trouve dans le paramètre allow-recursion. Le serveur DNS refuse les
 
 Il faut modifier dans la configuration du fichier /etc/bind/named.conf le paramètre "allow-recursion" et y mettre la bonne valeur : 192.168.0.0/24 et ensuite redémarrer le processus named.
 
+![Capture d'écran 2024-11-29 161903](https://github.com/user-attachments/assets/0a6a7f71-3e98-40a1-afa5-55f0e862dad2)
+
+Redémarrage : 
+
+![Capture d'écran 2024-11-29 162335](https://github.com/user-attachments/assets/2a0c5ec1-b85b-4c73-804f-ee4b3ebf5023)
+
+Désormais les ping vers www.google.com et www.woodytoys.lab fonctionnent et le problème est donc résolu.
+
+![Capture d'écran 2024-11-29 162637](https://github.com/user-attachments/assets/69013343-073e-4cb0-83c9-ff22038be874)
+
+
+
+
+
 
 
 
