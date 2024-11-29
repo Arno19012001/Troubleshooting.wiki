@@ -20,6 +20,23 @@ J'utilise la commande "netstat -nltpu" pour pouvoir identifier les ports à l'é
 
 ### Le resolver
 
+On peut voir que le résolveur est à l'écoute sur des ports en UDP comme en TCP sur ses interfaces.
+
+![Capture d'écran 2024-11-29 182653](https://github.com/user-attachments/assets/e645deed-07cf-44dc-85ba-5c3eb9c8e028)
+
+### Le soa
+
+De même pour le soa.
+
+![Capture d'écran 2024-11-29 182947](https://github.com/user-attachments/assets/ce00f784-2779-42a7-b7c1-543cea5ae7b8)
+
+
+
+
+
+
+
+
 
 
 
