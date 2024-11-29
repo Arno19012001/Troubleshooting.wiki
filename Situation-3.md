@@ -54,6 +54,9 @@ L'erreur se trouve dans le fichier de configuration du résolveur. En effet, il 
 
 Il faut ajouter la configuration des deux zones dans le fichier named.conf sans oublier de sauvegarder et de relancer le processus après.
 
+![Capture d'écran 2024-11-29 185133](https://github.com/user-attachments/assets/3a65663e-4ce1-4d0c-8be5-57504fe1dfdb)
+
+
 
 
 
