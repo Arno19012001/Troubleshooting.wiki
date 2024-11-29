@@ -1,1 +1,1 @@
-Welcome to the Travaux wiki!
+Welcome to the Troubleshooting wiki!
