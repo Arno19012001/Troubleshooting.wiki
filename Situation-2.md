@@ -62,6 +62,42 @@ Il semblerait que le paramètre "listen-on" soit mal configuré. Dans le cas act
 
 # Description du problème : 
 
+Le problème vient du fait que le soa n'écoute pas sur l'adresse 192.168.0.3 alors que c'est sur cette adresse que le résolveur lui envoie les requêtes DNS interne.
+
+Une autre erreur est qu'il manque le paramètre "forward only" dans le fichier de configuration du résolveur pour les zones interne et externe.
+
+# Proposition de solution
+
+Il faut modifier le fichier de configuration du soa (/etc/bind/named.conf) en donnant la valeur {any;} au paramètre "listen-on".
+
+![Capture d'écran 2024-11-29 174721](https://github.com/user-attachments/assets/23ae5f48-16bc-4b7f-8bb6-01f7d2c420f8)
+
+Il faut pas oublier de sauvegarder le fichier et de relancer le processus une fois la configuration modifiée.
+
+Je fais un netstat -nltpu pour vérifier que le soa écoute maintenant à la bonne adresse.
+
+![Capture d'écran 2024-11-29 175143](https://github.com/user-attachments/assets/f83fff42-0794-4ec4-94ce-5efc9656ab89)
+
+Pour le deuxième problème, je rajoute le paramètre "forward only" aux deux zones du fichier de configuration du résolveur et de ne pas pas oublier de sauvegarder le fichier et de relancer le processus une fois la configuration modifiée.
+
+![Capture d'écran 2024-11-29 175600](https://github.com/user-attachments/assets/3648d998-c4d4-4928-a3e9-61a4eb743718)
+
+Après toutes ces modifications je retente sur la direction un dig en inverse et en directe. Et ensuite un ping classique. Tout fonctionne, le problème est résolu.
+
+![Capture d'écran 2024-11-29 175947](https://github.com/user-attachments/assets/105c3b4d-c3de-485b-b1e0-cfc641e125a4)
+
+![Capture d'écran 2024-11-29 180025](https://github.com/user-attachments/assets/13898621-179b-482d-9488-455c2dd8c165)
+
+![Capture d'écran 2024-11-29 180101](https://github.com/user-attachments/assets/d191462a-4257-425a-82c6-7a02a5ce678a)
+
+
+
+ 
+
+
+
+
+
 
 
  
